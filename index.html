@@ -1469,6 +1469,26 @@ button.pin:hover{filter:brightness(1.06);box-shadow:0 0 0 4px rgba(13,185,221,.5
 #stage #S011 .vopts{top:228px!important}
 #stage #S011 .vq-intro{top:186px!important}
 #stage #S011 .vopts{top:240px!important}
+/* ===== V1.2 – תיבת השאלה מחוברת לסרגל העליון ===== */
+#stage .slide .q-head.qbox{left:0!important;right:0!important;top:56px!important;transform:none!important;width:auto!important;z-index:40!important;text-align:center}
+#stage .slide .q-head.qbox h2{border-radius:0 0 20px 20px!important;padding:16px 34px 10px!important;max-width:880px!important;box-shadow:0 8px 18px rgba(1,24,40,.25)!important}
+#stage .slide .q-head.qbox .q-tag{display:none!important}
+/* ===== V1.2 – מסך 5 ומפות: בלי מספרים, טקסט במרכז ===== */
+.map-pins .pin b{display:none!important}
+.map-pins .pin,.map-pins .pin.done{justify-content:center!important;text-align:center!important;padding:8px 22px!important;gap:0!important}
+/* ===== V1.2 – בועת משוב צרה מעל מוטי (שאלות קיר + מסך 11) ===== */
+#stage .slide.q-screen.qwall .qchars,#stage #S011 .qchars{bottom:40px!important}
+#stage .slide.q-screen.qwall .fb.fb,#stage #S011 .fb.fb{left:12px!important;right:auto!important;width:262px!important;max-width:262px!important;top:auto!important;bottom:418px!important;padding:12px 16px!important;box-sizing:border-box!important}
+#stage .slide.q-screen.qwall .fb.fb::after,#stage #S011 .fb.fb::after{left:96px!important;right:auto!important;top:auto!important;bottom:-15px!important;border-width:0!important;border-right-width:3px!important;border-bottom-width:3px!important;border-style:solid!important;transform:rotate(45deg)!important}
+#stage .slide.q-screen.qwall .fb.fb .btn,#stage #S011 .fb.fb .btn{margin-top:8px}
+/* ===== V1.2 – מסך 17: תמונות לאורך, כרטיסים באותו גובה ===== */
+#stage #S017 .mcq.mcq{display:flex!important;align-items:stretch!important;gap:14px!important;left:auto!important;right:24px!important;width:auto!important}
+#stage #S017 .mcq .opt.opt{width:200px!important;flex:none!important;height:auto!important}
+#stage #S017 .mcq .opt.opt img,#stage #S017:has(.fb.show) .mcq .opt.opt img{height:250px!important;width:100%!important;object-fit:cover!important}
+#stage .slide.q-screen.qwall .mcq.mcq,#stage .slide.q-screen.qwall:has(.fb.show) .mcq.mcq{left:290px!important}
+#stage #S011 .vopts.vopts{left:290px!important;right:20px!important;width:auto!important}
+#stage #S011 .vq-intro.vq-intro{left:290px!important}
+#stage .slide.slide.slide.slide .q-head.qbox.qbox,#stage .slide.slide.slide.slide:has(.fb.show) .q-head.qbox.qbox{left:0!important;right:0!important;top:56px!important;transform:none!important;width:auto!important}
 
 </style>
 </head>
