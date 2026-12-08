@@ -1529,7 +1529,7 @@ html body #stage .slide.slide.slide.slide.slide.slide.slide .q-head.qbox .q-inst
 #stage #S017 .mcq.mcq,#stage #S018 .mcq.mcq,#stage #S017:has(.fb.show) .mcq.mcq,#stage #S018:has(.fb.show) .mcq.mcq{display:flex!important;justify-content:center!important;align-items:stretch!important;gap:14px!important;left:300px!important;right:20px!important;width:auto!important;transform:none!important}
 #stage #S018 .mcq .opt.opt{width:200px!important;flex:none!important;height:auto!important}
 #stage #S018 .mcq .opt.opt img,#stage #S018:has(.fb.show) .mcq .opt.opt img{height:250px!important;width:100%!important;object-fit:cover!important;object-position:50% 0!important}
-#stage #S017 .fb.fb{width:300px!important;max-width:300px!important}
+#stage #S017 .fb.ok.fb{width:300px!important;max-width:300px!important}
 /* 19 – סיכום עם תמונות */
 .fsum.s28.pics .fkeys{grid-template-columns:repeat(3,1fr)!important;gap:16px!important}
 .fsum.s28.pics .fkeys li{padding:0 0 14px!important;overflow:hidden;gap:10px!important;min-height:0!important}
@@ -1541,6 +1541,19 @@ html body #stage .slide.slide.slide.slide.slide.slide.slide .q-head.qbox .q-inst
 .rem-card{position:absolute;z-index:3;top:590px;width:215px;min-height:84px;box-sizing:border-box;background:#fff;border-radius:14px;border-top:5px solid #a86400;padding:9px 12px;box-shadow:0 8px 18px rgba(0,0,0,.3);display:flex;flex-direction:column;gap:3px;text-align:right}
 .rem-card b{color:#a86400}
 .rem-card span{color:var(--navy);line-height:1.35}
+/* ===== V1.6 ===== */
+#stage #S013 .fb.ok.fb{width:250px!important;max-width:250px!important}
+/* 17, 18 – מרכז הקיר */
+#stage #S017 .mcq.mcq,#stage #S018 .mcq.mcq,#stage #S017:has(.fb.show) .mcq.mcq,#stage #S018:has(.fb.show) .mcq.mcq{left:189px!important;right:0!important}
+/* משוב ארוך בשאלות הקיר – בועה רחבה מעל מוטי */
+#stage .slide.q-screen.qwall .fb.fb.long,#stage .slide.q-screen.qwall .fb.fb.xlong{width:560px!important;max-width:560px!important}
+/* 19 – תמונות לאורך בלי חיתוך */
+.fsum.s28.pics .fkeys li .kpic{height:auto!important;aspect-ratio:5/6;object-fit:cover}
+.fsum.s28.pics{width:640px!important}
+/* 20 – תמונה על כל המסך, מלבנים בתחתית כל חלק */
+.rem-pic{left:0!important;top:0!important;width:1280px!important;height:720px!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.rem-card{top:auto!important;bottom:86px!important;width:290px!important;margin-left:15px}
+#stage .slide.q-screen.qwall .fb.fb.xlong{width:610px!important;max-width:610px!important}
 
 </style>
 </head>
@@ -1643,7 +1656,7 @@ html body #stage .slide.slide.slide.slide.slide.slide.slide .q-head.qbox .q-inst
 <img class="bg" src="assets/img/q_bg.jpg" alt="">
 <div class="q-head abs anim qbox"><h2><span class="q-tag">שאלה 4</span><span class="q-txt">נתקעתם בלי מספיק חומר, מה באמת עושים במצב כזה?</span><span class="q-inst">בחרו את התשובה הנכונה</span></h2></div>
 <div class="mcq  anim2"><button class="opt" data-correct="false"><b class="opt-letter">א</b><img src="assets/img/fix_d5f06f90e3_0.jpg" alt=""><span>מותר לערבב כמויות קטנות של חומרים</span></button><button class="opt" data-correct="false"><b class="opt-letter">ב</b><img src="assets/img/fix_d5f06f90e3_1.jpg" alt=""><span>מותר לערבב חומרים רק בקוטלי מזיקים</span></button><button class="opt" data-correct="false"><b class="opt-letter">ג</b><img src="assets/img/fix_d5f06f90e3_2.jpg" alt=""><span>מותר לערבב חומרים רק בקוטלי עשבים</span></button><button class="opt" data-correct="true"><b class="opt-letter">ד</b><img src="assets/img/fix_d5f06f90e3_3.jpg" alt=""><span>מותר לערבב חומרים אך ורק לפי הנחיות התווית</span></button></div>
-<div class="qchars"><img class="qc main" src="assets/img/moti_q_main.png" alt=""><img class="qc ok" src="assets/img/moti_fb_ok.png" alt=""><img class="qc no" src="assets/img/moti_fb_no.png" alt=""></div><div class="bubble side fb ok" data-layer="correct"><span class="verdict">לפי התווית!</span>נכון. מותר לערבב חומרים אך ורק לפי הנחיות התווית.<button class="btn go" data-action="next">המשך</button></div><div class="bubble side fb no long" data-layer="incorrect"><span class="verdict">התווית קובעת.</span>חומרי ההדברה מגיעים מרוכזים ולכן מסוכנים מאוד. על החומר להיות מאוחסן באריזתו המקורית, כאשר התווית שלמה וקל לקרוא את הוראות השימוש, האזהרות והמינונים. יש לערבב אך ורק לפי הנחיות התווית.<span class="right">התשובה הנכונה: מותר לערבב חומרים אך ורק לפי הנחיות התווית</span><button class="btn go" data-action="next">המשך</button></div>
+<div class="qchars"><img class="qc main" src="assets/img/moti_q_main.png" alt=""><img class="qc ok" src="assets/img/moti_fb_ok.png" alt=""><img class="qc no" src="assets/img/moti_fb_no.png" alt=""></div><div class="bubble side fb ok" data-layer="correct"><span class="verdict">לפי התווית!</span>נכון. מותר לערבב חומרים<br>אך ורק לפי הנחיות התווית.<button class="btn go" data-action="next">המשך</button></div><div class="bubble side fb no long" data-layer="incorrect"><span class="verdict">התווית קובעת.</span>חומרי ההדברה מגיעים מרוכזים ולכן מסוכנים מאוד. על החומר להיות מאוחסן באריזתו המקורית, כאשר התווית שלמה וקל לקרוא את הוראות השימוש, האזהרות והמינונים. יש לערבב אך ורק לפי הנחיות התווית.<span class="right">התשובה הנכונה: מותר לערבב חומרים אך ורק לפי הנחיות התווית</span><button class="btn go" data-action="next">המשך</button></div>
 <aside class="pnotes"><b>הערות הפקה</b><ul><li>תסריט: שקף 17, 18</li><li>המפתח מגובה מקור (2א3) וממתין לאישור המוס&quot;ל.</li></ul></aside>
 </section>
 <section class="slide " id="S014" data-title="וידאו: הדברה" data-ch="1" data-type="video" data-script-slides="19">
@@ -1686,7 +1699,7 @@ html body #stage .slide.slide.slide.slide.slide.slide.slide .q-head.qbox .q-inst
 <aside class="pnotes"><b>הערות הפקה</b><ul><li>תסריט: שקף 28</li></ul></aside>
 </section>
 <section class="slide " id="S020" data-title="חשוב לזכור" data-ch="1" data-type="remember" data-script-slides="28">
-<img class="bg rem-blur" src="assets/img/s19r_bg.jpg" alt=""><img class="rem-pic anim" src="assets/img/s19r_bg.jpg" alt=""><div class="ttl">חשוב לזכור</div><div class="rem-card anim2" style="left:186px;--d:0.30s"><b>ערבוב חומרים</b><span>אך ורק לפי הנחיות התווית.</span></div><div class="rem-card anim2" style="left:413px;--d:0.45s"><b>דשנים</b><span>מתייחסים כמו לחומרי הדברה - ציוד מגן אישי והיגיינה.</span></div><div class="rem-card anim2" style="left:640px;--d:0.60s"><b>מכל ריק</b><span>שטיפה שלוש פעמים לפחות, ניקוב ומעיכה, והשלכה לנקודת איסוף ייעודית.</span></div><div class="rem-card anim2" style="left:867px;--d:0.75s"><b>אחסון</b><span>הפרדה מוחלטת ממתחם האוכל; ארון נעול ומשולט; משטפת עיניים ומקלחת חירום בסמוך.</span></div>
+<img class="bg rem-blur" src="assets/img/s19r_bg.jpg" alt=""><img class="rem-pic anim" src="assets/img/s19r_bg.jpg" alt=""><div class="ttl">חשוב לזכור</div><div class="rem-card anim2" style="left:0px;--d:0.30s"><b>ערבוב חומרים</b><span>אך ורק לפי הנחיות התווית.</span></div><div class="rem-card anim2" style="left:320px;--d:0.45s"><b>דשנים</b><span>מתייחסים כמו לחומרי הדברה - ציוד מגן אישי והיגיינה.</span></div><div class="rem-card anim2" style="left:640px;--d:0.60s"><b>מכל ריק</b><span>שטיפה שלוש פעמים לפחות, ניקוב ומעיכה, והשלכה לנקודת איסוף ייעודית.</span></div><div class="rem-card anim2" style="left:960px;--d:0.75s"><b>אחסון</b><span>הפרדה מוחלטת ממתחם האוכל; ארון נעול ומשולט; משטפת עיניים ומקלחת חירום בסמוך.</span></div>
 <aside class="pnotes"><b>הערות הפקה</b><ul><li>תסריט: שקף 28</li><li>מסך חדש: חשוב לזכור – פרק הדברה.</li></ul></aside>
 </section>
 <section class="slide " id="S021" data-title="מסלול – נכנסים לפרק 2" data-ch="2" data-type="map" data-script-slides="30">
