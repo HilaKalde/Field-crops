@@ -1489,6 +1489,29 @@ button.pin:hover{filter:brightness(1.06);box-shadow:0 0 0 4px rgba(13,185,221,.5
 #stage #S011 .vopts.vopts{left:290px!important;right:20px!important;width:auto!important}
 #stage #S011 .vq-intro.vq-intro{left:290px!important}
 #stage .slide.slide.slide.slide .q-head.qbox.qbox,#stage .slide.slide.slide.slide:has(.fb.show) .q-head.qbox.qbox{left:0!important;right:0!important;top:56px!important;transform:none!important;width:auto!important}
+/* ===== V1.3 – פונט אחיד בכל הלומדה (גובר על כל כלל קודם) ===== */
+#topbar#topbar,#topbar#topbar *{font-size:14px!important}
+html body #stage .slide.slide.slide.slide.slide.slide.slide :is(p,span,li,div,button,b,small,h3,h4,strong,label,em,a):not(.ttl,.ttl *,.q-head,.q-head *,h1,h1 *,h2,h2 *,.title-card,.title-card *,.btn.start,.vph,.vph *,.fin-card h2,.fin-badge,.opt-letter,.vzoom){font-size:14px!important}
+html body #stage .slide.slide.slide.slide.slide.slide.slide :is(p,span,li,div,small,em,a,label):not(.ttl,.ttl *,.q-head,.q-head *,h1,h1 *,h2,h2 *,.title-card,.title-card *,.vph,.vph *,.verdict,.who,.hello,.closing,.fsum-lbl,.map-hint,.badge){font-weight:400!important}
+html body #stage .slide.slide.slide.slide.slide.slide.slide :is(b,strong,button,.verdict,.who,.hello,.closing,.fsum-lbl,.map-hint,.badge):not(.title-card *,.btn.start,.vph *){font-weight:700!important}
+html body #stage .slide.slide.slide.slide.slide.slide.slide :is(.ttl,.q-txt,h2:not(.fin-card h2)){font-weight:700!important}
+/* ===== V1.3 – בועות צרות יותר ===== */
+#S002 .intro-bubble{width:300px!important;max-width:300px!important}
+#S004 .how-bubble{width:440px!important;max-width:440px!important;left:auto!important;right:44px!important}
+#S004 .how-bubble .cards li.hw span{font-size:14px!important}
+.moti9{width:420px!important;--tail-y:24px!important}
+/* 7 – מלבן ההסבר בגובה הטקסט */
+#S007 .exp-note{height:auto!important;min-height:0!important;padding:14px 20px!important}
+/* 10 ושאלות הקיר – מוטי נמוך יותר, בועה רחבה מעט ובפרונט */
+#stage .slide.q-screen.qwall .qchars,#stage #S011 .qchars{bottom:4px!important}
+#stage .slide.q-screen.qwall .fb.fb,#stage #S011 .fb.fb{width:300px!important;max-width:300px!important;bottom:384px!important;z-index:60!important}
+/* 11 – מלבן לבן למעלה, בדיקה על הקיר, משולש הבועה מחובר */
+#stage #S011 .vq-intro.vq-intro{top:160px!important}
+#stage #S011 .vopts.vopts{top:216px!important}
+#stage #S011 .check.check{top:484px!important;bottom:auto!important;left:640px!important;right:auto!important;transform:none!important}
+#stage #S011 .fb.fb::after{content:""!important;position:absolute!important;width:26px!important;height:26px!important;background:#fff!important;border-style:solid!important;border-width:0 3px 3px 0!important;border-color:var(--cyan)!important;left:96px!important;right:auto!important;top:auto!important;bottom:-15px!important;transform:rotate(45deg)!important;clip-path:none!important}
+#stage #S011 .fb.ok.fb::after{border-color:#275114!important}
+#stage #S011 .fb.no.fb::after{border-color:#8F0000!important}
 
 </style>
 </head>
